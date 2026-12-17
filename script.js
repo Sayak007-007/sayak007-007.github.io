@@ -16,7 +16,7 @@ const S = 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/';
 
 // Showreel: a YouTube link or a direct .mp4 plays automatically. (An Instagram reel link also works,
 // but Instagram does not allow autoplay, so viewers press play inside the embed.)
-const SHOWREEL = { src: 'https://www.youtube.com/watch?v=9TQsrFa67dc' };
+const SHOWREEL = { src: 'https://youtu.be/_AaJXnyig_k' };
 
 const CATEGORIES = [
   {
